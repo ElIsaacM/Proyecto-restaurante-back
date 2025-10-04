@@ -1,0 +1,50 @@
+[
+  {
+    "nombre": "Coca-Cola Original",
+    "precio": 5,
+    "tiempoPreparacion": 2,
+    "tamano": "mediana",
+    "temperatura": "fría",
+    "tipo": "original"
+  },
+  {
+    "nombre": "Pepsi Cero",
+    "precio": 5,
+    "tiempoPreparacion": 2,
+    "tamano": "grande",
+    "temperatura": "helada",
+    "tipo": "cero"
+  },
+  {
+    "nombre": "Sprite Cero",
+    "precio": 5,
+    "tiempoPreparacion": 2,
+    "tamano": "pequeña",
+    "temperatura": "fría",
+    "tipo": "cero"
+  },
+  {
+    "nombre": "Jugo de Mango",
+    "precio": 6,
+    "tiempoPreparacion": 3,
+    "tamano": "mediano",
+    "temperatura": "frío",
+    "tipo": "agua"
+  },
+  {
+    "nombre": "Jugo de Fresa con Leche",
+    "precio": 7,
+    "tiempoPreparacion": 4,
+    "tamano": "grande",
+    "temperatura": "helado",
+    "tipo": "leche"
+  },
+  {
+    "nombre": "Jugo de Papaya",
+    "precio": 6,
+    "tiempoPreparacion": 3,
+    "tamano": "pequeño",
+    "temperatura": "frío",
+    "tipo": "leche"
+  }
+]

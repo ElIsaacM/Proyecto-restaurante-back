@@ -1,0 +1,103 @@
+[
+  {
+    "nombre": "Ensalada Tropical",
+    "precio": 18,
+    "tiempoPreparacion": 6,
+    "ingredientes": [
+      "piña",
+      "manzana",
+      "nuez",
+      "yogur"
+    ],
+    "calorias": 0,
+    "tipo": "dulce"
+  },
+  {
+    "nombre": "Ensalada César",
+    "precio": 22,
+    "tiempoPreparacion": 8,
+    "ingredientes": [
+      "lechuga romana",
+      "pollo",
+      "queso parmesano",
+      "crutones",
+      "aderezo césar"
+    ],
+    "calorias": 0,
+    "tipo": "salada"
+  },
+  {
+    "nombre": "Ensalada Mediterránea",
+    "precio": 20,
+    "tiempoPreparacion": 7,
+    "ingredientes": [
+      "pepino",
+      "tomate cherry",
+      "aceitunas negras",
+      "queso feta",
+      "aceite de oliva"
+    ],
+    "calorias": 0,
+    "tipo": "salada"
+  },
+  {
+    "nombre": "Hamburguesa Clásica",
+    "precio": 25,
+    "tiempoPreparacion": 10,
+    "ingredientes": [
+      "carne de res",
+      "queso cheddar",
+      "lechuga",
+      "tomate",
+      "pan brioche"
+    ],
+    "calorias": 0
+  },
+  {
+    "nombre": "Hamburguesa BBQ",
+    "precio": 30,
+    "tiempoPreparacion": 12,
+    "ingredientes": [
+      "carne de res",
+      "cebolla caramelizada",
+      "tocino",
+      "queso suizo",
+      "salsa BBQ"
+    ],
+    "calorias": 0
+  },
+  {
+    "nombre": "Hamburguesa Vegana",
+    "precio": 22,
+    "tiempoPreparacion": 9,
+    "ingredientes": [
+      "hamburguesa de lentejas",
+      "aguacate",
+      "rúgula",
+      "tomate",
+      "pan integral"
+    ],
+    "calorias": 0
+  },
+  {
+    "nombre": "Hamburguesa Clásica",
+    "precio": 25,
+    "tiempoPreparacion": 10,
+    "ingredientes": [
+      "carne",
+      "queso"
+    ],
+    "calorias": 550
+  },
+  {
+    "nombre": "Ensalada Clásica",
+    "precio": 25,
+    "tiempoPreparacion": 10,
+    "ingredientes": [
+      "tomate",
+      "lechuga"
+    ],
+    "calorias": 0,
+    "tipo": "salada"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "nombre": "Nuggets Clásicos",
+    "precio": 12,
+    "tiempoPreparacion": 6,
+    "salsas": [
+      "mayonesa",
+      "kétchup"
+    ]
+  },
+  {
+    "nombre": "Nuggets BBQ",
+    "precio": 14,
+    "tiempoPreparacion": 8,
+    "salsas": [
+      "salsa BBQ",
+      "mostaza dulce"
+    ]
+  },
+  {
+    "nombre": "Nuggets Picantes",
+    "precio": 13,
+    "tiempoPreparacion": 7,
+    "salsas": [
+      "sriracha",
+      "ajo cremoso"
+    ]
+  },
+  {
+    "nombre": "Papas Criollas con Ajo",
+    "precio": 10,
+    "tiempoPreparacion": 5,
+    "salsas": [
+      "salsa de ajo",
+      "mayonesa"
+    ]
+  },
+  {
+    "nombre": "Papas Fritas Clásicas",
+    "precio": 8,
+    "tiempoPreparacion": 4,
+    "salsas": [
+      "kétchup",
+      "mostaza"
+    ]
+  },
+  {
+    "nombre": "Papas Criollas Picantes",
+    "precio": 11,
+    "tiempoPreparacion": 6,
+    "salsas": [
+      "sriracha",
+      "salsa tártara"
+    ]
+  }
+]
